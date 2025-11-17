@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfMuonSach xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MuonSach>
+    <ctm>
+      <ChiTietMuon>
+        <IdSach>1</IdSach>
+        <TenSach>Đắc Nhân Tâm</TenSach>
+        <TrangThai>0</TrangThai>
+      </ChiTietMuon>
+    </ctm>
+    <ID>1</ID>
+    <TenNguoiMuon>Ly</TenNguoiMuon>
+    <SDT>082492749</SDT>
+    <NgayMuon>2025-11-13T10:19:47.8213947+07:00</NgayMuon>
+    <NgayTra>2025-11-13T10:19:47.8295917+07:00</NgayTra>
+    <NgayTraThucTe xsi:nil="true" />
+    <TrangThai>0</TrangThai>
+  </MuonSach>
+  <MuonSach>
+    <ctm>
+      <ChiTietMuon>
+        <IdSach>3</IdSach>
+        <TenSach>Harry Potter và Hòn đá Phù thủy</TenSach>
+        <TrangThai>0</TrangThai>
+      </ChiTietMuon>
+      <ChiTietMuon>
+        <IdSach>5</IdSach>
+        <TenSach>Nhà Giả Kim</TenSach>
+        <TrangThai>0</TrangThai>
+      </ChiTietMuon>
+    </ctm>
+    <ID>2</ID>
+    <TenNguoiMuon />
+    <SDT />
+    <NgayMuon>2025-11-13T10:20:05.082169+07:00</NgayMuon>
+    <NgayTra>2025-11-19T10:20:05</NgayTra>
+    <NgayTraThucTe xsi:nil="true" />
+    <TrangThai>0</TrangThai>
+  </MuonSach>
+</ArrayOfMuonSach>

@@ -1,0 +1,13 @@
+1	Kỹ năng sống	
+2	Tâm lý	
+3	Tiểu thuyết	
+4	Khoa học	
+5	Triết lý	
+6	Văn học	
+7	Tư duy	
+8	Tự truyện	
+9	Chính trị	
+10	Nông nghiệp	
+11	Thiếu nhi	
+12	Tài chính	
+13	Kỹ năng sống	

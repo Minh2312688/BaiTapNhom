@@ -1,0 +1,27 @@
+1	Phát triển bản thân	Các sách giúp hoàn thiện bản thân, cải thiện lối sống, thói quen và tư duy tích cực.
+2	Kỹ năng sống	Cung cấp kỹ năng thực tiễn như giao tiếp, quản lý thời gian, ra quyết định… trong đời sống.
+3	Tâm lý	Phân tích hành vi, cảm xúc, động lực và các vấn đề tâm lý cá nhân hoặc xã hội.
+4	Giới trẻ	Tập trung vào những trải nghiệm, thách thức và định hướng sống của thanh thiếu niên.
+5	Tiểu thuyết	Các tác phẩm hư cấu với cốt truyện phong phú, thuộc nhiều thể loại như tình cảm, phiêu lưu, kinh điển…
+6	Văn học	Tác phẩm mang giá trị nghệ thuật cao, thường gắn liền với văn hóa, truyền thống và cảm xúc.
+7	Fantasy (Kỳ ảo)	Tác phẩm hư cấu chứa yếu tố phép thuật, sinh vật huyền bí, thế giới tưởng tượng.
+8	Khoa học	Trình bày kiến thức khoa học tự nhiên, vũ trụ, công nghệ… giúp nâng cao tư duy logic.
+9	Lịch sử	Ghi lại và phân tích các sự kiện, nhân vật và quá trình phát triển của xã hội loài người.
+10	Triết lý	Gợi mở tư duy sâu sắc về bản chất cuộc sống, con người và thế giới.
+11	Cuộc sống	Những bài học, triết lý thực tế, đôi khi giản dị nhưng mang ý nghĩa sâu xa về đời sống.
+12	Tư duy	Phát triển năng lực suy nghĩ, phân tích, sáng tạo và giải quyết vấn đề.
+13	Truyền cảm hứng	Truyền động lực, niềm tin và thái độ tích cực giúp người đọc hành động và thay đổi.
+14	Tình yêu	Khai thác khía cạnh lãng mạn, cảm xúc và các mối quan hệ yêu đương.
+15	Tình cảm	Bao gồm tình thân, tình bạn, nhân ái, cảm xúc con người nói chung.
+16	Tự truyện	Ghi lại cuộc đời thật của tác giả hoặc người nổi tiếng với nhiều bài học sâu sắc.
+17	Giáo dục	Chia sẻ kinh nghiệm, phương pháp hoặc triết lý giáo dục hiệu quả.
+18	Lý tưởng sống	Tập trung vào hoài bão, mục tiêu sống, và hành trình theo đuổi đam mê.
+19	Chính trị	Phân tích hệ thống quyền lực, tư tưởng chính trị, và các vấn đề xã hội.
+20	Tương lai u ám (Dystopia)	Miêu tả thế giới giả tưởng mang tính phê phán xã hội, thường là áp bức, độc tài.
+21	Nông nghiệp	Tập trung vào trồng trọt, chăn nuôi, triết lý canh tác và sản xuất nông nghiệp bền vững.
+22	Sinh thái	Bảo vệ môi trường, lối sống xanh, và sự kết nối giữa con người và thiên nhiên.
+23	Thiếu nhi	Dành cho trẻ nhỏ, thường dễ hiểu, gần gũi, có tính giáo dục và nuôi dưỡng tâm hồn.
+24	Tuổi thơ	Gợi lại những kỷ niệm, cảm xúc và không gian thời thơ ấu, thường mang tính hoài niệm.
+25	Tài chính	Quản lý tiền bạc, tiết kiệm, đầu tư, lập kế hoạch tài chính cá nhân.
+26	Khởi nghiệp	Hướng dẫn và chia sẻ kinh nghiệm lập nghiệp, xây dựng doanh nghiệp, tư duy kinh doanh.
+27	hhh	ffff

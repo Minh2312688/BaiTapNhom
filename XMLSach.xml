@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSach xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Sach>
+    <ID>1</ID>
+    <TenSach>Đắc Nhân Tâm</TenSach>
+    <MaTL>1</MaTL>
+    <NamXB>2020-01-01T00:00:00</NamXB>
+    <TacGia>Dale Carnegie</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>1</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>2</ID>
+    <TenSach>Tuổi Trẻ Đáng Giá Bao Nhiêu</TenSach>
+    <MaTL>2</MaTL>
+    <NamXB>2018-01-01T00:00:00</NamXB>
+    <TacGia>Rosie Nguyễn</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>3</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>4</MaCD>
+    <GiaMua>30000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>3</ID>
+    <TenSach>Harry Potter và Hòn đá Phù thủy</TenSach>
+    <MaTL>3</MaTL>
+    <NamXB>2003-01-01T00:00:00</NamXB>
+    <TacGia>J.K. Rowling</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>7</MaCD>
+    <GiaMua>462649</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>4</ID>
+    <TenSach>Lược sử thời gian</TenSach>
+    <MaTL>4</MaTL>
+    <NamXB>2005-01-01T00:00:00</NamXB>
+    <TacGia>Stephen Hawking</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>8</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>5</ID>
+    <TenSach>Nhà Giả Kim</TenSach>
+    <MaTL>5</MaTL>
+    <NamXB>2010-01-01T00:00:00</NamXB>
+    <TacGia>Paulo Coelho</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>1</MaCD>
+    <GiaMua>40000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>6</ID>
+    <TenSach>Không Gia Đình</TenSach>
+    <MaTL>6</MaTL>
+    <NamXB>2008-01-01T00:00:00</NamXB>
+    <TacGia>Hector Malot</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>15</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>7</ID>
+    <TenSach>Bí mật của Phan Thiên Ân</TenSach>
+    <MaTL>7</MaTL>
+    <NamXB>2021-01-01T00:00:00</NamXB>
+    <TacGia>Og Mandino</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>13</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>8</ID>
+    <TenSach>Mắt Biếc</TenSach>
+    <MaTL>3</MaTL>
+    <NamXB>2002-01-01T00:00:00</NamXB>
+    <TacGia>Nguyễn Nhật Ánh</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>14</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>9</ID>
+    <TenSach>Totto-chan bên cửa sổ</TenSach>
+    <MaTL>8</MaTL>
+    <NamXB>2006-01-01T00:00:00</NamXB>
+    <TacGia>Tetsuko Kuroyanagi</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>17</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>10</ID>
+    <TenSach>Chiến binh cầu vồng</TenSach>
+    <MaTL>8</MaTL>
+    <NamXB>2012-01-01T00:00:00</NamXB>
+    <TacGia>Andrea Hirata</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>10</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>11</ID>
+    <TenSach>Đồi gió hú</TenSach>
+    <MaTL>3</MaTL>
+    <NamXB>1998-01-01T00:00:00</NamXB>
+    <TacGia>Emily Brontë</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>1</MaCD>
+    <GiaMua>62000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>12</ID>
+    <TenSach>Thép đã tôi thế đấy</TenSach>
+    <MaTL>8</MaTL>
+    <NamXB>2001-01-01T00:00:00</NamXB>
+    <TacGia>Nikolai A. Ostrovsky</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>11</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>13</ID>
+    <TenSach>Sapiens: Lược sử loài người</TenSach>
+    <MaTL>4</MaTL>
+    <NamXB>2015-01-01T00:00:00</NamXB>
+    <TacGia>Yuval Noah Harari</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>9</MaCD>
+    <GiaMua>30000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>14</ID>
+    <TenSach>1984</TenSach>
+    <MaTL>9</MaTL>
+    <NamXB>1949-01-01T00:00:00</NamXB>
+    <TacGia>George Orwell</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>7</MaCD>
+    <GiaMua>100000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>15</ID>
+    <TenSach>Cuộc cách mạng một cọng rơm</TenSach>
+    <MaTL>10</MaTL>
+    <NamXB>2009-01-01T00:00:00</NamXB>
+    <TacGia>Masanobu Fukuoka</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>22</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>16</ID>
+    <TenSach>Tôi thấy hoa vàng trên cỏ xanh</TenSach>
+    <MaTL>3</MaTL>
+    <NamXB>2010-01-01T00:00:00</NamXB>
+    <TacGia>Nguyễn Nhật Ánh</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>24</MaCD>
+    <GiaMua>45000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>17</ID>
+    <TenSach>Dế Mèn phiêu lưu ký</TenSach>
+    <MaTL>11</MaTL>
+    <NamXB>1996-01-01T00:00:00</NamXB>
+    <TacGia>Tô Hoài</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>23</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>18</ID>
+    <TenSach>Chiến tranh và hòa bình</TenSach>
+    <MaTL>3</MaTL>
+    <NamXB>1869-01-01T00:00:00</NamXB>
+    <TacGia>Lev Tolstoy</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>9</MaCD>
+    <GiaMua>50000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>19</ID>
+    <TenSach>Con đường thoát hạn</TenSach>
+    <MaTL>12</MaTL>
+    <NamXB>2023-01-01T00:00:00</NamXB>
+    <TacGia>Tony Buổi Sáng</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>26</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>19</ID>
+    <TenSach>Doraemon</TenSach>
+    <MaTL>12</MaTL>
+    <NamXB>2025-10-06T00:00:00</NamXB>
+    <TacGia>Tony Buổi Sáng</TacGia>
+    <NguonGoc>Minh</NguonGoc>
+    <Tang>1</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>26</MaCD>
+    <GiaMua>35000</GiaMua>
+    <NgayTraSach xsi:nil="true" />
+  </Sach>
+  <Sach>
+    <ID>20</ID>
+    <TenSach>Bảy thói quen của người thành đạt</TenSach>
+    <MaTL>13</MaTL>
+    <NamXB>2011-01-01T00:00:00</NamXB>
+    <TacGia>Stephen R. Covey</TacGia>
+    <NguonGoc>Sở hữu cá nhân</NguonGoc>
+    <Tang>2</Tang>
+    <TrangThai>0</TrangThai>
+    <MaCD>1</MaCD>
+    <GiaMua>20000</GiaMua>
+    <NgayTraSach>2025-11-25T00:00:00</NgayTraSach>
+  </Sach>
+</ArrayOfSach>

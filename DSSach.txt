@@ -1,0 +1,21 @@
+1,Đắc Nhân Tâm,1,1/1/2020 12:00:00 AM,Dale Carnegie,Sở hữu cá nhân,1,-1,1,11/16/2025 11:54:49 PM,D:\Download\Ebook-Dac-nhan-tam.jpg,20000
+2,Tuổi Trẻ Đáng Giá Bao Nhiêu,2,1/1/2018 12:00:00 AM,Rosie Nguyễn,Sở hữu cá nhân,3,0,4,,,30000
+3,Harry Potter và Hòn đá Phù thủy,3,1/1/2003 12:00:00 AM,J.K. Rowling,Sở hữu cá nhân,2,0,7,,,462649
+4,Lược sử thời gian,4,1/1/2005 12:00:00 AM,Stephen Hawking,Sở hữu cá nhân,2,0,8,,,20000
+5,Nhà Giả Kim,5,1/1/2010 12:00:00 AM,Paulo Coelho,Sở hữu cá nhân,1,0,1,,,40000
+6,Không Gia Đình,6,1/1/2008 12:00:00 AM,Hector Malot,Sở hữu cá nhân,1,0,15,,,20000
+7,Bí mật của Phan Thiên Ân,7,1/1/2021 12:00:00 AM,Og Mandino,Sở hữu cá nhân,1,0,13,,,20000
+8,Mắt Biếc,3,1/1/2002 12:00:00 AM,Nguyễn Nhật Ánh,Sở hữu cá nhân,1,0,14,,,20000
+9,Totto-chan bên cửa sổ,8,1/1/2006 12:00:00 AM,Tetsuko Kuroyanagi,Sở hữu cá nhân,2,0,17,,,20000
+10,Chiến binh cầu vồng,8,1/1/2012 12:00:00 AM,Andrea Hirata,Sở hữu cá nhân,1,0,10,,,20000
+11,Đồi gió hú,3,1/1/1998 12:00:00 AM,Emily Brontë,Sở hữu cá nhân,1,0,1,,,62000
+12,Thép đã tôi thế đấy,8,1/1/2001 12:00:00 AM,Nikolai A. Ostrovsky,Sở hữu cá nhân,2,0,11,,,20000
+13,Sapiens: Lược sử loài người,4,1/1/2015 12:00:00 AM,Yuval Noah Harari,Sở hữu cá nhân,1,0,9,,,30000
+14,1984,9,1/1/1949 12:00:00 AM,George Orwell,Sở hữu cá nhân,2,0,7,,,100000
+15,Cuộc cách mạng một cọng rơm,10,1/1/2009 12:00:00 AM,Masanobu Fukuoka,Sở hữu cá nhân,1,0,22,,,20000
+16,Tôi thấy hoa vàng trên cỏ xanh,3,1/1/2010 12:00:00 AM,Nguyễn Nhật Ánh,Sở hữu cá nhân,2,0,24,,,45000
+17,Dế Mèn phiêu lưu ký,11,1/1/1996 12:00:00 AM,Tô Hoài,Sở hữu cá nhân,1,0,23,,,20000
+18,Chiến tranh và hòa bình,3,1/1/1869 12:00:00 AM,Lev Tolstoy,Sở hữu cá nhân,2,0,9,,,50000
+19,Con đường thoát hạn,12,1/1/2023 12:00:00 AM,Tony Buổi Sáng,Sở hữu cá nhân,2,0,26,,,20000
+19,Doraemon,12,10/6/2025 12:00:00 AM,Tony Buổi Sáng,Minh,1,0,26,,,35000
+20,Bảy thói quen của người thành đạt,13,1/1/2011 12:00:00 AM,Stephen R. Covey,Sở hữu cá nhân,2,0,1,11/25/2025 12:00:00 AM,,20000
